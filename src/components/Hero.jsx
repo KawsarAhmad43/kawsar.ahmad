@@ -14,12 +14,15 @@ export default function Hero({ onNavigate }) {
 
 
           <h1 className="hero-title">
-            Hi, I'm <span className="highlight">Kawsar Ahmad</span>
+            Hi, I&apos;m <span className="highlight">Md. Kawsar Ahmad</span>
           </h1>
-          <h2 className="hero-subtitle">Senior Software Engineer & Full-Stack Architect</h2>
+          <h2 className="hero-subtitle">Associate Manager &amp; AI/ML Lead | Full-Stack Architect</h2>
           <p className="hero-description">
-            Engineering scalable microservices, intuitive modern user interfaces, and applied AI workflows.
-            Blending solid architectural patterns with pixel-perfect liquid aesthetics.
+            Md. Kawsar Ahmad is an Associate Manager &amp; AI/ML Lead at Falcon Communication Ltd. with 5+ years of
+            experience building scalable Generative AI, GraphRAG, and full-stack systems. He specializes in Edge
+            Computing on NVIDIA Jetson Orin and Jetson Xavier hardware, Explainable AI (XAI), and Causal Machine
+            Learning, and is the creator of a top-rated, clinically validated Bangladesh Dengue dataset on Mendeley Data
+            and Kaggle.
           </p>
 
           <div className="hero-actions-stack">

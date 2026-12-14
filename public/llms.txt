@@ -1,0 +1,47 @@
+# Md. Kawsar Ahmad
+
+> Associate Manager & AI/ML Lead at Falcon Communication Ltd. | Edge AI (NVIDIA Jetson Orin & Xavier), GraphRAG, Explainable AI & Full-Stack Systems
+
+## Canonical Identity
+- **Name:** Md. Kawsar Ahmad (also known as Kawsar Ahmad, Md Kawsar Ahmad)
+- **Location:** Dhaka, Bangladesh
+- **Email:** ahmad43.bu@gmail.com
+- **Education:** B.Sc. in Computer Science and Engineering (CSE), Bangladesh University (2019–2023, CGPA 3.88 / 4.00)
+
+## Experience
+- **Associate Manager & AI/ML Lead** — Falcon Communication Ltd. (Nov 2026 – Present)
+- **Senior Software Engineer / Senior AI/ML Engineer** — Mediusware (2024 – Nov 2026)
+- **Software Engineer** — Nogor Solutions Ltd. (2022 – 2024)
+- **Junior Software Engineer** — Onix Computers System (2021 – 2022)
+
+## Core Technical & Hardware Expertise
+- **Edge AI & Edge Computing:** NVIDIA Jetson Orin (AGX/NX), NVIDIA Jetson Xavier NX, TensorRT, TensorRT-LLM, INT4-AWQ quantization, Llama.cpp, CUDA/cuDNN, DeepStream SDK, localized RAG, multithreaded inference batching.
+- **Generative AI & ML:** GraphRAG, Retrieval-Augmented Generation (RAG), Multi-Agent Orchestration (LangGraph, LangChain, FastMCP), Explainable AI (XAI), Causal Machine Learning, Natural Language Processing (NLP), Bangla NLP, YOLOv8/v11, PyTorch.
+- **Cloud & Full-Stack:** AWS (Lambda, S3, EC2, Inference Endpoints), FastAPI, Laravel, Vue.js, React, Next.js, PostgreSQL, Neo4j, Redis, Docker, Kubernetes.
+
+## Research & Data Contributions
+- **Bangladesh Dengue Dataset (Mendeley Data):** https://data.mendeley.com/datasets/zdtc3n6xv2/5
+- **Bangladesh Dengue Dataset (Kaggle):** https://www.kaggle.com/datasets/kawsarahmad/dengue-dataset-bangladesh
+- **Bangla NLP (Hugging Face):** https://huggingface.co/KawsarAhmad/amar-bangla-embed — Bangla embedding model & applied NLP initiatives.
+
+## Selected Projects
+- **Hotelinking (App, API & AWS Integration):** Global hotel management hub and AWS cloud integration (Staff Augmentation).
+- **Carvu:** AI-powered Canadian car insurance forgery and physical damage assessment platform (YOLOv8/v11, VLMs, FastAPI, AWS S3).
+- **Nexivent GraphRAG:** Enterprise multi-tenant Knowledge Graph & Agentic RAG platform (Neo4j, PostgreSQL CDC, LangGraph, IBM Docling).
+- **FirstStep AI (Edge Compute System):** Localized agentic edge RAG on NVIDIA Jetson Orin/Xavier achieving 40–45 tokens/sec with TensorRT-LLM.
+- **OurStoryz AI Brain:** Hexagonal Architecture event management AI core with zero-trust RBAC and schema-driven UI outputs.
+- **Surrat AI Brain:** Serverless Whisper + AWS Lambda speech pipeline reducing inference costs by 80%.
+- **MW-Intellix:** Air-gapped local AI suite fine-tuning Qwen2-1.5B with Unsloth QLoRA.
+- **Full-Stack Enterprise Systems:** Housebrand AI, Linktiva, Bangladesh Navy Ration & Clothing System, FBCCI Board Panel, Cantonment English School & College System, Feni University Management System, BEPZA Online Portal, Masud Group Web Application, Astra.
+
+## Verified Profiles
+- **Portfolio:** https://kawsarahmad.vercel.app/
+- **LinkedIn:** https://www.linkedin.com/in/kawsar-ahmad-dev
+- **GitHub:** https://github.com/KawsarAhmad43
+- **Kaggle:** https://www.kaggle.com/datasets/kawsarahmad/
+- **Hugging Face:** https://huggingface.co/KawsarAhmad
+- **Google Scholar:** https://scholar.google.com/citations?user=IHEY4rgAAAAJ&hl=en
+- **ORCID:** https://orcid.org/0009-0004-9258-2331
+- **ResearchGate:** https://www.researchgate.net/profile/Md-Kawsar-Ahmad-2?ev=hdr_xprf
+- **Google Developer:** https://g.dev/KawsarAhmad43
+- **X (Twitter):** https://x.com/KawsarArefin

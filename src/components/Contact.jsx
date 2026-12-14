@@ -8,15 +8,15 @@ const generalInfo = [
     id: 'phone',
     icon: <FaPhoneAlt />,
     label: 'Phone',
-    value: '+880 1234 567890',
-    link: 'tel:+8801234567890'
+    value: '+880 1877 437613',
+    link: 'tel:+8801877437613'
   },
   {
     id: 'email',
     icon: <FaEnvelope />,
     label: 'Email',
-    value: 'kawsarahmad.dev@gmail.com',
-    link: 'mailto:kawsarahmad.dev@gmail.com'
+    value: 'ahmad43.bu@gmail.com',
+    link: 'mailto:ahmad43.bu@gmail.com'
   },
   {
     id: 'location',
@@ -32,36 +32,36 @@ const socialProfiles = [
     id: 'linkedin',
     icon: <FaLinkedin />,
     label: 'LinkedIn',
-    value: 'kawsarahmad',
-    link: 'https://linkedin.com/in/kawsarahmad'
+    value: 'kawsar-ahmad-dev',
+    link: 'https://www.linkedin.com/in/kawsar-ahmad-dev'
   },
   {
     id: 'github',
     icon: <FaGithub />,
     label: 'GitHub',
-    value: 'shaheen2013',
-    link: 'https://github.com/shaheen2013'
+    value: 'KawsarAhmad43',
+    link: 'https://github.com/KawsarAhmad43'
   },
   {
     id: 'googledev',
     icon: <FaGoogle />,
     label: 'Google Developer',
-    value: 'Kawsar Ahmad',
-    link: '#'
+    value: 'KawsarAhmad43',
+    link: 'https://g.dev/KawsarAhmad43'
   },
   {
     id: 'researchgate',
     icon: <FaResearchgate />,
     label: 'ResearchGate',
-    value: 'Kawsar Ahmad',
-    link: '#'
+    value: 'Md. Kawsar Ahmad',
+    link: 'https://www.researchgate.net/profile/Md-Kawsar-Ahmad-2?ev=hdr_xprf'
   },
   {
     id: 'kaggle',
     icon: <FaKaggle />,
     label: 'Kaggle',
     value: 'kawsarahmad',
-    link: '#'
+    link: 'https://www.kaggle.com/kawsarahmad'
   }
 ];
 
