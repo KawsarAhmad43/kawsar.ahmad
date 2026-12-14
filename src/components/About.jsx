@@ -83,7 +83,7 @@ export default function About({ onNavigate }) {
               Hello! I'm <span className="highlight">Kawsar Ahmad</span>.
             </h3>
             <p className="bio-lead">
-              A dedicated Software Engineer and Full-Stack Architect with over 4 years of industry experience turning intricate product requirements into elegant, high-impact digital solutions.
+              A dedicated Software Engineer and Full-Stack Architect with over 5 years of industry experience turning intricate product requirements into elegant, high-impact digital solutions.
             </p>
             <p className="bio-body">
               My engineering journey is rooted in building reliable, fault-tolerant web applications. Having led frontend migrations to Next.js and optimized distributed APIs in Node.js and Python, I bring a holistic perspective to every project—from system architecture and database design to micro-animations and accessibility standards.
