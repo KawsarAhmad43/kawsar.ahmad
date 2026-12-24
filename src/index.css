@@ -1,3 +1,4 @@
+/* Dark Mode (Commented out for now)
 :root {
   --color-bg: #0a0a0a;
   --color-surface: rgba(255, 255, 255, 0.05);
@@ -6,7 +7,22 @@
   --color-secondary: #ff00ff;
   --color-text: #ffffff;
   --color-text-muted: #888888;
-  
+
+  --font-main: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-heading: 'Outfit', system-ui, -apple-system, sans-serif;
+}
+*/
+
+/* Light Mode (Default) */
+:root {
+  --color-bg: #f8fafc;
+  --color-surface: rgba(255, 255, 255, 0.85);
+  --color-surface-hover: rgba(15, 23, 42, 0.06);
+  --color-primary: #0ea5e9;
+  --color-secondary: #6366f1;
+  --color-text: #0f172a;
+  --color-text-muted: #475569;
+
   --font-main: 'Inter', system-ui, -apple-system, sans-serif;
   --font-heading: 'Outfit', system-ui, -apple-system, sans-serif;
 }
@@ -63,4 +79,215 @@ a {
 }
 ::-webkit-scrollbar-thumb:hover {
   background: var(--color-primary);
+}
+
+/* Light Mode Surface & Contrast Overrides */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.86);
+  border-color: rgba(15, 23, 42, 0.1);
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+}
+
+.liquid-navbar {
+  background: rgba(255, 255, 255, 0.82) !important;
+  border-color: rgba(15, 23, 42, 0.1) !important;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08) !important;
+}
+
+.nav-link {
+  color: #475569 !important;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #0f172a !important;
+}
+
+.ai-assistant-btn {
+  background: rgba(14, 165, 233, 0.1) !important;
+  border-color: rgba(14, 165, 233, 0.3) !important;
+}
+
+.ai-btn-inner {
+  color: #0f172a !important;
+}
+
+.hero-subtitle,
+.hero-description,
+.exp-desc-short,
+.project-desc,
+.chat-header-subtitle,
+.chat-welcome-desc,
+.starter-card-desc,
+.chat-footer-note {
+  color: #475569 !important;
+}
+
+.hero-ask-trigger,
+.btn-secondary,
+.hero-cv-btn {
+  background: rgba(255, 255, 255, 0.85) !important;
+  border-color: rgba(15, 23, 42, 0.14) !important;
+  color: #0f172a !important;
+}
+
+.chat-shell {
+  background: rgba(255, 255, 255, 0.9) !important;
+  border-color: rgba(15, 23, 42, 0.1) !important;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08) !important;
+}
+
+.chat-header,
+.chat-composer-area {
+  background: rgba(248, 250, 252, 0.9) !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+}
+
+.chat-header-title,
+.chat-welcome-title,
+.starter-card-title,
+.chat-sender-name,
+.chat-input,
+.exp-company,
+.project-title,
+.ach-title,
+.modal-title {
+  color: #0f172a !important;
+}
+
+.chat-message.ai .chat-bubble,
+.chat-starter-card,
+.chat-clear-btn,
+.chat-input-box,
+.quick-prompt-chip,
+.chat-widget-card,
+.chat-widget-experience,
+.chat-cert-item,
+.chat-skill-group {
+  background: rgba(241, 245, 249, 0.85) !important;
+  border-color: rgba(15, 23, 42, 0.1) !important;
+  color: #0f172a !important;
+}
+
+.chat-message.user .chat-bubble {
+  background: rgba(14, 165, 233, 0.14) !important;
+  border-color: rgba(14, 165, 233, 0.3) !important;
+  color: #0f172a !important;
+}
+
+/* About, Skills, Experience, Contact & Modal Light Mode Contrast */
+.subsection-title,
+.section-subheading,
+.pillars-heading,
+.skill-category-title,
+.pillar-title,
+.stat-label,
+.contact-card h4,
+.social-card h4,
+.contact-card strong,
+.social-card strong,
+.form-title,
+.modal-section h4,
+.proj-modal-title {
+  color: #0f172a !important;
+}
+
+.stat-card,
+.pillar-card,
+.experience-card,
+.experience-card-active,
+.skill-category-card,
+.achievement-card,
+.contact-card,
+.social-card,
+.project-card {
+  background: rgba(255, 255, 255, 0.9) !important;
+  border-color: rgba(15, 23, 42, 0.1) !important;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06) !important;
+}
+
+.stat-detail,
+.pillar-desc,
+.exp-date,
+.ach-org,
+.ach-date,
+.contact-item-value,
+.social-value,
+.proj-modal-desc-full {
+  color: #475569 !important;
+}
+
+.exp-date {
+  background: rgba(15, 23, 42, 0.05) !important;
+  border-color: rgba(15, 23, 42, 0.1) !important;
+}
+
+.skill-badge,
+.tag {
+  background: rgba(241, 245, 249, 0.95) !important;
+  border: 1px solid rgba(15, 23, 42, 0.12) !important;
+  color: #0f172a !important;
+}
+
+.form-group input,
+.form-group textarea {
+  background: #f8fafc !important;
+  border: 1px solid rgba(15, 23, 42, 0.15) !important;
+  color: #0f172a !important;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #94a3b8 !important;
+}
+
+.modal-content,
+.proj-modal-content {
+  background: #ffffff !important;
+  border-color: rgba(15, 23, 42, 0.12) !important;
+  color: #0f172a !important;
+}
+
+.modal-list li,
+.proj-modal-list li {
+  color: #334155 !important;
+}
+
+.modal-close,
+.proj-modal-close {
+  background: rgba(15, 23, 42, 0.08) !important;
+  color: #0f172a !important;
+}
+
+.modal-close:hover,
+.proj-modal-close:hover {
+  background: rgba(239, 68, 68, 0.15) !important;
+  color: #dc2626 !important;
+}
+
+/* About Pillar Card: Icon beside Title */
+.pillar-card {
+  display: grid !important;
+  grid-template-columns: 44px 1fr;
+  align-items: center;
+  column-gap: 0.9rem;
+  row-gap: 0.75rem;
+}
+
+.pillar-card .pillar-icon {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 !important;
+}
+
+.pillar-card .pillar-title {
+  margin: 0 !important;
+  line-height: 1.25;
+}
+
+.pillar-card .pillar-desc {
+  grid-column: 1 / -1;
 }
